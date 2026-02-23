@@ -1,0 +1,32 @@
+{
+  "name": "wholesale-app-backend",
+  "version": "1.0.0",
+  "description": "Wholesale/B2B Inventory Liquidation API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "migrate": "node migrations/migrate.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.11.3",
+    "multer": "^1.4.5-lts.1",
+    "uuid": "^9.0.0",
+    "express-validator": "^7.0.1",
+    "csv-parser": "^3.0.0",
+    "xlsx": "^0.18.5",
+    "helmet": "^7.0.0",
+    "express-rate-limit": "^7.0.0",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.7.0"
+  }
+}
